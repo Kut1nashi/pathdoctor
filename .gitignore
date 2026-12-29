@@ -1,0 +1,19 @@
+# Binaries and build outputs
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Snapshots and local scratch
+/snapshots/
+*.bak
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
